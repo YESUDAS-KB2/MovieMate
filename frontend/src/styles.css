@@ -1,0 +1,573 @@
+/* Body & General */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  /* Duller, subtle gradient background */
+  background-color: linear-gradient(135deg, #a3a3c2, #8c8ca1);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Form Section */
+.form-section form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.form-section input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  min-width: 200px;
+}
+
+.form-section button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #ff6b81;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-section button:hover {
+  background: #ff4757;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  min-width: 150px;
+}
+
+/* Movie Grid */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Movie Card */
+.movie-card {
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+}
+
+.movie-card h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.movie-card p {
+  margin: 5px 0;
+}
+
+/* Status Labels */
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.status.watching {
+  background-color: #ff9800;
+}
+
+.status.completed {
+  background-color: #4caf50;
+}
+
+.status.wishlist {
+  background-color: #2196f3;
+}
+
+/* Delete Button */
+.delete-btn {
+  margin-top: 15px;
+  background-color: #f44336;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+/* Body & General */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  /* Duller, subtle gradient background */
+  background: linear-gradient(135deg, #a3a3c2, #8c8ca1);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 40px;
+  /* Different background color for header */
+  background-color: #3f51b5; /* deep blue */
+  padding: 40px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Form Section */
+.form-section form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.form-section input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  min-width: 200px;
+}
+
+.form-section button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #ff6b81;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-section button:hover {
+  background: #ff4757;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  min-width: 150px;
+}
+
+/* Movie Grid */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px 40px 20px;
+}
+
+/* Movie Card */
+.movie-card {
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+}
+
+.movie-card h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.movie-card p {
+  margin: 5px 0;
+}
+
+/* Status Labels */
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.status.watching {
+  background-color: #ff9800;
+}
+
+.status.completed {
+  background-color: #4caf50;
+}
+
+.status.wishlist {
+  background-color: #2196f3;
+}
+
+/* Delete Button */
+.delete-btn {
+  margin-top: 15px;
+  background-color: #f44336;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+
+
+/* General body */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f2f2; /* dull background for readability */
+  color: #333;
+}
+
+/* Header */
+.app-header {
+  background-color: #2c3e50;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Form Section */
+.form-section {
+  background-color: #ecf0f1;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-section input {
+  padding: 8px;
+  width: 200px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Add Movie button */
+.form-section button {
+  padding: 10px 15px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-section button:hover {
+  background-color: #2ecc71;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Movies grid */
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+/* Movie card */
+.movie-card {
+  background-color: #fff;
+  padding: 15px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.movie-card h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.movie-card p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Status badges */
+.status {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.status.watching { background-color: #3498db; }
+.status.completed { background-color: #2ecc71; }
+.status.wishlist { background-color: #e67e22; }
+
+/* Buttons */
+.movie-card button {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-btn {
+  background-color: #2980b9;
+  color: white;
+  margin-right: 5px;
+}
+
+.edit-btn:hover { background-color: #3498db; }
+
+.delete-btn {
+  background-color: #c0392b;
+  color: white;
+}
+
+.delete-btn:hover { background-color: #e74c3c; }
+
+.save-btn {
+  background-color: #27ae60;
+  color: white;
+  margin-right: 5px;
+}
+
+.save-btn:hover { background-color: #2ecc71; }
+
+.cancel-btn {
+  background-color: #7f8c8d;
+  color: white;
+}
+
+.cancel-btn:hover { background-color: #95a5a6; }
+
+/* Edit inputs inside card */
+.movie-card input {
+  width: 100%;
+  margin: 5px 0;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+.app-header {
+  background-color: #3e4e5e;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.form-section {
+  background-color: #fff;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-section input {
+  padding: 0.5rem;
+  margin: 0.5rem 0.25rem;
+  width: calc(33% - 0.5rem);
+}
+
+.form-section button {
+  background-color: #3e4e5e;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-section button:hover {
+  background-color: #2e3b45;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.movie-card {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.movie-card button {
+  margin-right: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #f0ad4e;
+  color: #fff;
+}
+
+.delete-btn {
+  background-color: #d9534f;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #ec971f;
+}
+
+.delete-btn:hover {
+  background-color: #c9302c;
+}
+
+.chart-section {
+  background-color: #fff;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.watch-party-section {
+  background-color: #f8f8f8;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 8px;
+}
+
+.friend-input {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.friend-input input {
+  flex: 1;
+}
+
+.friend-input button {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.friend-input button:hover {
+  background-color: #d9363e;
+}
+
+.party-result {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background-color: #e6f7ff;
+  border-radius: 5px;
+}
